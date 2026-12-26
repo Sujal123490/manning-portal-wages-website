@@ -1,6 +1,6 @@
 import type { NextConfig } from 'next';
 
-const DEFAULT_API = 'https://seaspanportalcspfix-api.vercel.app';
+const DEFAULT_API = 'https://seaspanportalv07979-api.vercel.app';
 
 // On Vercel the browser calls /api on the website itself, and Next forwards it to
 // the API. This keeps the session cookie first-party.
